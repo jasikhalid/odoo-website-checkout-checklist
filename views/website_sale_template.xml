@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="basic_snippet_banner" inherit_id="website_sale.cart_lines" name="Shopping Cart Lines">
+        <xpath expr="//div[@class='d-none d-md-block']" position="after">
+            <input type="checkbox" name="backend_boolean" value="boolean" t-on-change="onValueChange"/>
+<!--            <CheckBox value="boolean" disabled="boolean" t-on-change="onValueChange"/>-->
+        </xpath>
+    </template>
+</odoo>

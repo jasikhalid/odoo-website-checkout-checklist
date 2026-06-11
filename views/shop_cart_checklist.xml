@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="basic_checklist_template" name="Shopping Cart Lines">
+        <div class="col-md-12">
+            <input type="checkbox" name="backend_boolean"/>
+        </div>
+    </template>
+</odoo>
